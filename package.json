@@ -1,0 +1,9 @@
+{
+  "name": "boomtrack-finance",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "client": "npm --prefix client run dev",
+    "server": "node server/server.js"
+  }
+}
